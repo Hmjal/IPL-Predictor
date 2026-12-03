@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Datasets (raw and processed)
+ml/datasets/raw/*
+!ml/datasets/raw/.gitkeep
+ml/datasets/processed/*
+!ml/datasets/processed/.gitkeep
+
+# Large model binaries (keep metadata, schemas, metrics, checksums)
+ml/artifacts/*.joblib
+ml/artifacts/*.pkl
+ml/artifacts/*.cbm
+ml/artifacts/*.xgb
+ml/artifacts/*.lgb
+ml/artifacts/*.parquet
+ml/artifacts/**/*.joblib
+ml/artifacts/**/*.pkl
+ml/artifacts/**/*.cbm
+ml/artifacts/**/*.xgb
+ml/artifacts/**/*.lgb
+ml/artifacts/**/*.parquet
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
