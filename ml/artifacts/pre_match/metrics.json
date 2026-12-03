@@ -1,0 +1,161 @@
+{
+  "best_model": "catboost",
+  "test_metrics": {
+    "n_samples": 144,
+    "accuracy": 0.4305555555555556,
+    "precision": 0.4305555555555556,
+    "recall": 1.0,
+    "f1": 0.6019417475728155,
+    "roc_auc": 0.5041306058221873,
+    "log_loss": 0.6995176859449259,
+    "brier_score": 0.25318366211627313,
+    "confusion_matrix": [
+      [
+        0,
+        82
+      ],
+      [
+        0,
+        62
+      ]
+    ],
+    "calibration_curve": {
+      "mean_predicted_prob": [
+        0.520799648433731
+      ],
+      "fraction_of_positives": [
+        0.4305555555555556
+      ]
+    }
+  },
+  "comparison_table": {
+    "logistic_regression": {
+      "val_log_loss": 0.6896522155091147,
+      "val_roc_auc": 0.5420289855072463,
+      "test_accuracy": 0.4236111111111111,
+      "test_roc_auc": 0.4339103068450039,
+      "test_log_loss": 0.7125039219517295,
+      "test_brier_score": 0.25961543481059696
+    },
+    "xgboost": {
+      "val_log_loss": 0.6918636271951244,
+      "val_roc_auc": 0.52,
+      "test_accuracy": 0.4375,
+      "test_roc_auc": 0.5035405192761605,
+      "test_log_loss": 0.7001814191104196,
+      "test_brier_score": 0.253514793624813
+    },
+    "lightgbm": {
+      "val_log_loss": 0.6920652695898578,
+      "val_roc_auc": 0.5130434782608695,
+      "test_accuracy": 0.4097222222222222,
+      "test_roc_auc": 0.4645948072383949,
+      "test_log_loss": 0.7014862572527166,
+      "test_brier_score": 0.25416574148140825
+    },
+    "catboost": {
+      "val_log_loss": 0.6921874342213766,
+      "val_roc_auc": 0.5053140096618358,
+      "test_accuracy": 0.4305555555555556,
+      "test_roc_auc": 0.5041306058221873,
+      "test_log_loss": 0.6995176859449259,
+      "test_brier_score": 0.25318366211627313
+    }
+  },
+  "baselines": {
+    "higher_elo_baseline": {
+      "n_samples": 144,
+      "accuracy": 0.5,
+      "precision": 0.4264705882352941,
+      "recall": 0.46774193548387094,
+      "f1": 0.4461538461538462,
+      "roc_auc": 0.512588512981904,
+      "log_loss": 0.7021988926473945,
+      "brier_score": 0.2542959009044592,
+      "confusion_matrix": [
+        [
+          43,
+          39
+        ],
+        [
+          33,
+          29
+        ]
+      ],
+      "calibration_curve": {
+        "mean_predicted_prob": [
+          0.367874832139785,
+          0.45596564956977986,
+          0.5451894556270549,
+          0.626774676639399
+        ],
+        "fraction_of_positives": [
+          0.7,
+          0.3939393939393939,
+          0.40350877192982454,
+          0.5454545454545454
+        ]
+      }
+    },
+    "home_team_baseline": {
+      "n_samples": 144,
+      "accuracy": 0.4305555555555556,
+      "precision": 0.391304347826087,
+      "recall": 0.5806451612903226,
+      "f1": 0.4675324675324675,
+      "roc_auc": 0.44728560188827693,
+      "log_loss": 0.7086227804669891,
+      "brier_score": 0.2577083333333333,
+      "confusion_matrix": [
+        [
+          26,
+          56
+        ],
+        [
+          26,
+          36
+        ]
+      ],
+      "calibration_curve": {
+        "mean_predicted_prob": [
+          0.4638888888888886,
+          0.5499999999999998
+        ],
+        "fraction_of_positives": [
+          0.4722222222222222,
+          0.3888888888888889
+        ]
+      }
+    },
+    "toss_winner_baseline": {
+      "n_samples": 144,
+      "accuracy": 0.5555555555555556,
+      "precision": 0.4583333333333333,
+      "recall": 0.1774193548387097,
+      "f1": 0.2558139534883721,
+      "roc_auc": 0.509441384736428,
+      "log_loss": 0.6895010041504579,
+      "brier_score": 0.24817777777777777,
+      "confusion_matrix": [
+        [
+          69,
+          13
+        ],
+        [
+          51,
+          11
+        ]
+      ],
+      "calibration_curve": {
+        "mean_predicted_prob": [
+          0.4799999999999988,
+          0.5199999999999997
+        ],
+        "fraction_of_positives": [
+          0.425,
+          0.4583333333333333
+        ]
+      }
+    }
+  }
+}

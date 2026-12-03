@@ -37,6 +37,7 @@ class MongoManager:
             logger.info("Connected to MongoDB (%s/%s)", self.uri, self.db_name)
         except Exception as exc:
             logger.warning("MongoDB unavailable at startup (predictions still work): %s", exc)
+            self.close()
 
     def close(self) -> None:
         if self.client is not None:

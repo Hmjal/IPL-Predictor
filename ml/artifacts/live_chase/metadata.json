@@ -1,0 +1,40 @@
+{
+  "model_name": "live_chase",
+  "model_version": "1.0.0",
+  "feature_schema_version": "1.0.0",
+  "trained_at_utc": "2026-12-03T18:40:14.671679+00:00",
+  "data_range": {
+    "seasons": [
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "n_matches": 1211,
+  "git_commit": "2257539",
+  "random_seed": 42,
+  "refit_on_train_plus_val": true,
+  "test_metrics_source": "earlier_train_only_fit_on_untouched_test",
+  "library_versions": {
+    "scikit_learn": "1.6.1",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "joblib": "1.6.0"
+  }
+}

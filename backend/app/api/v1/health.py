@@ -6,7 +6,8 @@ from fastapi import APIRouter
 from pydantic import BaseModel
 
 from app.core.config import settings
-from app.ml.model_loader import MODEL_NAMES, model_registry
+from app.ml import model_loader
+from app.ml.model_loader import MODEL_NAMES
 
 router = APIRouter(tags=["health"])
 
@@ -26,7 +27,8 @@ class HealthResponse(BaseModel):
 @router.get("/health", response_model=HealthResponse)
 async def get_health() -> HealthResponse:
     """Return service health status and loaded model summary."""
-    loaded = list(model_registry.models.keys()) if model_registry else []
+    reg = model_loader.model_registry
+    loaded = list(reg.models.keys()) if reg else []
     missing = [m for m in MODEL_NAMES if m not in loaded]
     return HealthResponse(
         status="ok",

@@ -1,0 +1,583 @@
+{
+  "Kolkata Knight Riders__VS__Royal Challengers Bengaluru": {
+    "matches": 36,
+    "team_a_wins": 20,
+    "team_b_wins": 16,
+    "team_a": "Kolkata Knight Riders",
+    "team_b": "Royal Challengers Bengaluru"
+  },
+  "Chennai Super Kings__VS__Punjab Kings": {
+    "matches": 33,
+    "team_a_wins": 16,
+    "team_b_wins": 17,
+    "team_a": "Chennai Super Kings",
+    "team_b": "Punjab Kings"
+  },
+  "Delhi Capitals__VS__Rajasthan Royals": {
+    "matches": 32,
+    "team_a_wins": 17,
+    "team_b_wins": 15,
+    "team_a": "Delhi Capitals",
+    "team_b": "Rajasthan Royals"
+  },
+  "Mumbai Indians__VS__Royal Challengers Bengaluru": {
+    "matches": 36,
+    "team_a_wins": 19,
+    "team_b_wins": 17,
+    "team_a": "Mumbai Indians",
+    "team_b": "Royal Challengers Bengaluru"
+  },
+  "Deccan Chargers__VS__Kolkata Knight Riders": {
+    "matches": 9,
+    "team_a_wins": 2,
+    "team_b_wins": 7,
+    "team_a": "Deccan Chargers",
+    "team_b": "Kolkata Knight Riders"
+  },
+  "Punjab Kings__VS__Rajasthan Royals": {
+    "matches": 31,
+    "team_a_wins": 13,
+    "team_b_wins": 18,
+    "team_a": "Punjab Kings",
+    "team_b": "Rajasthan Royals"
+  },
+  "Deccan Chargers__VS__Delhi Capitals": {
+    "matches": 11,
+    "team_a_wins": 4,
+    "team_b_wins": 7,
+    "team_a": "Deccan Chargers",
+    "team_b": "Delhi Capitals"
+  },
+  "Chennai Super Kings__VS__Mumbai Indians": {
+    "matches": 41,
+    "team_a_wins": 20,
+    "team_b_wins": 21,
+    "team_a": "Chennai Super Kings",
+    "team_b": "Mumbai Indians"
+  },
+  "Deccan Chargers__VS__Rajasthan Royals": {
+    "matches": 9,
+    "team_a_wins": 2,
+    "team_b_wins": 7,
+    "team_a": "Deccan Chargers",
+    "team_b": "Rajasthan Royals"
+  },
+  "Mumbai Indians__VS__Punjab Kings": {
+    "matches": 36,
+    "team_a_wins": 18,
+    "team_b_wins": 18,
+    "team_a": "Mumbai Indians",
+    "team_b": "Punjab Kings"
+  },
+  "Rajasthan Royals__VS__Royal Challengers Bengaluru": {
+    "matches": 32,
+    "team_a_wins": 15,
+    "team_b_wins": 17,
+    "team_a": "Rajasthan Royals",
+    "team_b": "Royal Challengers Bengaluru"
+  },
+  "Chennai Super Kings__VS__Kolkata Knight Riders": {
+    "matches": 32,
+    "team_a_wins": 21,
+    "team_b_wins": 11,
+    "team_a": "Chennai Super Kings",
+    "team_b": "Kolkata Knight Riders"
+  },
+  "Deccan Chargers__VS__Mumbai Indians": {
+    "matches": 10,
+    "team_a_wins": 4,
+    "team_b_wins": 6,
+    "team_a": "Deccan Chargers",
+    "team_b": "Mumbai Indians"
+  },
+  "Delhi Capitals__VS__Punjab Kings": {
+    "matches": 36,
+    "team_a_wins": 18,
+    "team_b_wins": 18,
+    "team_a": "Delhi Capitals",
+    "team_b": "Punjab Kings"
+  },
+  "Chennai Super Kings__VS__Royal Challengers Bengaluru": {
+    "matches": 35,
+    "team_a_wins": 21,
+    "team_b_wins": 14,
+    "team_a": "Chennai Super Kings",
+    "team_b": "Royal Challengers Bengaluru"
+  },
+  "Kolkata Knight Riders__VS__Mumbai Indians": {
+    "matches": 37,
+    "team_a_wins": 12,
+    "team_b_wins": 25,
+    "team_a": "Kolkata Knight Riders",
+    "team_b": "Mumbai Indians"
+  },
+  "Delhi Capitals__VS__Royal Challengers Bengaluru": {
+    "matches": 34,
+    "team_a_wins": 13,
+    "team_b_wins": 21,
+    "team_a": "Delhi Capitals",
+    "team_b": "Royal Challengers Bengaluru"
+  },
+  "Deccan Chargers__VS__Punjab Kings": {
+    "matches": 10,
+    "team_a_wins": 3,
+    "team_b_wins": 7,
+    "team_a": "Deccan Chargers",
+    "team_b": "Punjab Kings"
+  },
+  "Kolkata Knight Riders__VS__Rajasthan Royals": {
+    "matches": 31,
+    "team_a_wins": 17,
+    "team_b_wins": 14,
+    "team_a": "Kolkata Knight Riders",
+    "team_b": "Rajasthan Royals"
+  },
+  "Chennai Super Kings__VS__Delhi Capitals": {
+    "matches": 33,
+    "team_a_wins": 21,
+    "team_b_wins": 12,
+    "team_a": "Chennai Super Kings",
+    "team_b": "Delhi Capitals"
+  },
+  "Kolkata Knight Riders__VS__Punjab Kings": {
+    "matches": 34,
+    "team_a_wins": 21,
+    "team_b_wins": 13,
+    "team_a": "Kolkata Knight Riders",
+    "team_b": "Punjab Kings"
+  },
+  "Deccan Chargers__VS__Royal Challengers Bengaluru": {
+    "matches": 11,
+    "team_a_wins": 6,
+    "team_b_wins": 5,
+    "team_a": "Deccan Chargers",
+    "team_b": "Royal Challengers Bengaluru"
+  },
+  "Delhi Capitals__VS__Mumbai Indians": {
+    "matches": 38,
+    "team_a_wins": 17,
+    "team_b_wins": 21,
+    "team_a": "Delhi Capitals",
+    "team_b": "Mumbai Indians"
+  },
+  "Chennai Super Kings__VS__Rajasthan Royals": {
+    "matches": 32,
+    "team_a_wins": 16,
+    "team_b_wins": 16,
+    "team_a": "Chennai Super Kings",
+    "team_b": "Rajasthan Royals"
+  },
+  "Punjab Kings__VS__Royal Challengers Bengaluru": {
+    "matches": 38,
+    "team_a_wins": 18,
+    "team_b_wins": 20,
+    "team_a": "Punjab Kings",
+    "team_b": "Royal Challengers Bengaluru"
+  },
+  "Chennai Super Kings__VS__Deccan Chargers": {
+    "matches": 10,
+    "team_a_wins": 6,
+    "team_b_wins": 4,
+    "team_a": "Chennai Super Kings",
+    "team_b": "Deccan Chargers"
+  },
+  "Mumbai Indians__VS__Rajasthan Royals": {
+    "matches": 32,
+    "team_a_wins": 16,
+    "team_b_wins": 16,
+    "team_a": "Mumbai Indians",
+    "team_b": "Rajasthan Royals"
+  },
+  "Delhi Capitals__VS__Kolkata Knight Riders": {
+    "matches": 36,
+    "team_a_wins": 16,
+    "team_b_wins": 20,
+    "team_a": "Delhi Capitals",
+    "team_b": "Kolkata Knight Riders"
+  },
+  "Kochi Tuskers Kerala__VS__Royal Challengers Bengaluru": {
+    "matches": 2,
+    "team_a_wins": 0,
+    "team_b_wins": 2,
+    "team_a": "Kochi Tuskers Kerala",
+    "team_b": "Royal Challengers Bengaluru"
+  },
+  "Pune Warriors India__VS__Punjab Kings": {
+    "matches": 6,
+    "team_a_wins": 3,
+    "team_b_wins": 3,
+    "team_a": "Pune Warriors India",
+    "team_b": "Punjab Kings"
+  },
+  "Kochi Tuskers Kerala__VS__Pune Warriors India": {
+    "matches": 1,
+    "team_a_wins": 0,
+    "team_b_wins": 1,
+    "team_a": "Kochi Tuskers Kerala",
+    "team_b": "Pune Warriors India"
+  },
+  "Kochi Tuskers Kerala__VS__Mumbai Indians": {
+    "matches": 1,
+    "team_a_wins": 1,
+    "team_b_wins": 0,
+    "team_a": "Kochi Tuskers Kerala",
+    "team_b": "Mumbai Indians"
+  },
+  "Delhi Capitals__VS__Pune Warriors India": {
+    "matches": 5,
+    "team_a_wins": 3,
+    "team_b_wins": 2,
+    "team_a": "Delhi Capitals",
+    "team_b": "Pune Warriors India"
+  },
+  "Chennai Super Kings__VS__Kochi Tuskers Kerala": {
+    "matches": 2,
+    "team_a_wins": 1,
+    "team_b_wins": 1,
+    "team_a": "Chennai Super Kings",
+    "team_b": "Kochi Tuskers Kerala"
+  },
+  "Mumbai Indians__VS__Pune Warriors India": {
+    "matches": 6,
+    "team_a_wins": 5,
+    "team_b_wins": 1,
+    "team_a": "Mumbai Indians",
+    "team_b": "Pune Warriors India"
+  },
+  "Kochi Tuskers Kerala__VS__Kolkata Knight Riders": {
+    "matches": 2,
+    "team_a_wins": 2,
+    "team_b_wins": 0,
+    "team_a": "Kochi Tuskers Kerala",
+    "team_b": "Kolkata Knight Riders"
+  },
+  "Kochi Tuskers Kerala__VS__Rajasthan Royals": {
+    "matches": 2,
+    "team_a_wins": 1,
+    "team_b_wins": 1,
+    "team_a": "Kochi Tuskers Kerala",
+    "team_b": "Rajasthan Royals"
+  },
+  "Chennai Super Kings__VS__Pune Warriors India": {
+    "matches": 6,
+    "team_a_wins": 4,
+    "team_b_wins": 2,
+    "team_a": "Chennai Super Kings",
+    "team_b": "Pune Warriors India"
+  },
+  "Deccan Chargers__VS__Kochi Tuskers Kerala": {
+    "matches": 1,
+    "team_a_wins": 1,
+    "team_b_wins": 0,
+    "team_a": "Deccan Chargers",
+    "team_b": "Kochi Tuskers Kerala"
+  },
+  "Pune Warriors India__VS__Royal Challengers Bengaluru": {
+    "matches": 5,
+    "team_a_wins": 0,
+    "team_b_wins": 5,
+    "team_a": "Pune Warriors India",
+    "team_b": "Royal Challengers Bengaluru"
+  },
+  "Delhi Capitals__VS__Kochi Tuskers Kerala": {
+    "matches": 2,
+    "team_a_wins": 1,
+    "team_b_wins": 1,
+    "team_a": "Delhi Capitals",
+    "team_b": "Kochi Tuskers Kerala"
+  },
+  "Pune Warriors India__VS__Rajasthan Royals": {
+    "matches": 5,
+    "team_a_wins": 1,
+    "team_b_wins": 4,
+    "team_a": "Pune Warriors India",
+    "team_b": "Rajasthan Royals"
+  },
+  "Deccan Chargers__VS__Pune Warriors India": {
+    "matches": 4,
+    "team_a_wins": 3,
+    "team_b_wins": 1,
+    "team_a": "Deccan Chargers",
+    "team_b": "Pune Warriors India"
+  },
+  "Kochi Tuskers Kerala__VS__Punjab Kings": {
+    "matches": 1,
+    "team_a_wins": 0,
+    "team_b_wins": 1,
+    "team_a": "Kochi Tuskers Kerala",
+    "team_b": "Punjab Kings"
+  },
+  "Kolkata Knight Riders__VS__Pune Warriors India": {
+    "matches": 5,
+    "team_a_wins": 4,
+    "team_b_wins": 1,
+    "team_a": "Kolkata Knight Riders",
+    "team_b": "Pune Warriors India"
+  },
+  "Pune Warriors India__VS__Sunrisers Hyderabad": {
+    "matches": 2,
+    "team_a_wins": 0,
+    "team_b_wins": 2,
+    "team_a": "Pune Warriors India",
+    "team_b": "Sunrisers Hyderabad"
+  },
+  "Royal Challengers Bengaluru__VS__Sunrisers Hyderabad": {
+    "matches": 27,
+    "team_a_wins": 12,
+    "team_b_wins": 15,
+    "team_a": "Royal Challengers Bengaluru",
+    "team_b": "Sunrisers Hyderabad"
+  },
+  "Delhi Capitals__VS__Sunrisers Hyderabad": {
+    "matches": 26,
+    "team_a_wins": 12,
+    "team_b_wins": 14,
+    "team_a": "Delhi Capitals",
+    "team_b": "Sunrisers Hyderabad"
+  },
+  "Kolkata Knight Riders__VS__Sunrisers Hyderabad": {
+    "matches": 32,
+    "team_a_wins": 21,
+    "team_b_wins": 11,
+    "team_a": "Kolkata Knight Riders",
+    "team_b": "Sunrisers Hyderabad"
+  },
+  "Punjab Kings__VS__Sunrisers Hyderabad": {
+    "matches": 26,
+    "team_a_wins": 8,
+    "team_b_wins": 18,
+    "team_a": "Punjab Kings",
+    "team_b": "Sunrisers Hyderabad"
+  },
+  "Chennai Super Kings__VS__Sunrisers Hyderabad": {
+    "matches": 24,
+    "team_a_wins": 15,
+    "team_b_wins": 9,
+    "team_a": "Chennai Super Kings",
+    "team_b": "Sunrisers Hyderabad"
+  },
+  "Rajasthan Royals__VS__Sunrisers Hyderabad": {
+    "matches": 24,
+    "team_a_wins": 10,
+    "team_b_wins": 14,
+    "team_a": "Rajasthan Royals",
+    "team_b": "Sunrisers Hyderabad"
+  },
+  "Mumbai Indians__VS__Sunrisers Hyderabad": {
+    "matches": 26,
+    "team_a_wins": 15,
+    "team_b_wins": 11,
+    "team_a": "Mumbai Indians",
+    "team_b": "Sunrisers Hyderabad"
+  },
+  "Mumbai Indians__VS__Rising Pune Supergiant": {
+    "matches": 6,
+    "team_a_wins": 2,
+    "team_b_wins": 4,
+    "team_a": "Mumbai Indians",
+    "team_b": "Rising Pune Supergiant"
+  },
+  "Gujarat Lions__VS__Punjab Kings": {
+    "matches": 4,
+    "team_a_wins": 2,
+    "team_b_wins": 2,
+    "team_a": "Gujarat Lions",
+    "team_b": "Punjab Kings"
+  },
+  "Gujarat Lions__VS__Rising Pune Supergiant": {
+    "matches": 4,
+    "team_a_wins": 3,
+    "team_b_wins": 1,
+    "team_a": "Gujarat Lions",
+    "team_b": "Rising Pune Supergiant"
+  },
+  "Gujarat Lions__VS__Mumbai Indians": {
+    "matches": 4,
+    "team_a_wins": 2,
+    "team_b_wins": 2,
+    "team_a": "Gujarat Lions",
+    "team_b": "Mumbai Indians"
+  },
+  "Punjab Kings__VS__Rising Pune Supergiant": {
+    "matches": 4,
+    "team_a_wins": 2,
+    "team_b_wins": 2,
+    "team_a": "Punjab Kings",
+    "team_b": "Rising Pune Supergiant"
+  },
+  "Gujarat Lions__VS__Sunrisers Hyderabad": {
+    "matches": 5,
+    "team_a_wins": 0,
+    "team_b_wins": 5,
+    "team_a": "Gujarat Lions",
+    "team_b": "Sunrisers Hyderabad"
+  },
+  "Rising Pune Supergiant__VS__Royal Challengers Bengaluru": {
+    "matches": 4,
+    "team_a_wins": 2,
+    "team_b_wins": 2,
+    "team_a": "Rising Pune Supergiant",
+    "team_b": "Royal Challengers Bengaluru"
+  },
+  "Gujarat Lions__VS__Royal Challengers Bengaluru": {
+    "matches": 5,
+    "team_a_wins": 2,
+    "team_b_wins": 3,
+    "team_a": "Gujarat Lions",
+    "team_b": "Royal Challengers Bengaluru"
+  },
+  "Kolkata Knight Riders__VS__Rising Pune Supergiant": {
+    "matches": 4,
+    "team_a_wins": 3,
+    "team_b_wins": 1,
+    "team_a": "Kolkata Knight Riders",
+    "team_b": "Rising Pune Supergiant"
+  },
+  "Rising Pune Supergiant__VS__Sunrisers Hyderabad": {
+    "matches": 4,
+    "team_a_wins": 3,
+    "team_b_wins": 1,
+    "team_a": "Rising Pune Supergiant",
+    "team_b": "Sunrisers Hyderabad"
+  },
+  "Delhi Capitals__VS__Gujarat Lions": {
+    "matches": 4,
+    "team_a_wins": 3,
+    "team_b_wins": 1,
+    "team_a": "Delhi Capitals",
+    "team_b": "Gujarat Lions"
+  },
+  "Delhi Capitals__VS__Rising Pune Supergiant": {
+    "matches": 4,
+    "team_a_wins": 2,
+    "team_b_wins": 2,
+    "team_a": "Delhi Capitals",
+    "team_b": "Rising Pune Supergiant"
+  },
+  "Gujarat Lions__VS__Kolkata Knight Riders": {
+    "matches": 4,
+    "team_a_wins": 3,
+    "team_b_wins": 1,
+    "team_a": "Gujarat Lions",
+    "team_b": "Kolkata Knight Riders"
+  },
+  "Gujarat Titans__VS__Lucknow Super Giants": {
+    "matches": 8,
+    "team_a_wins": 5,
+    "team_b_wins": 3,
+    "team_a": "Gujarat Titans",
+    "team_b": "Lucknow Super Giants"
+  },
+  "Chennai Super Kings__VS__Lucknow Super Giants": {
+    "matches": 7,
+    "team_a_wins": 3,
+    "team_b_wins": 4,
+    "team_a": "Chennai Super Kings",
+    "team_b": "Lucknow Super Giants"
+  },
+  "Delhi Capitals__VS__Gujarat Titans": {
+    "matches": 8,
+    "team_a_wins": 3,
+    "team_b_wins": 5,
+    "team_a": "Delhi Capitals",
+    "team_b": "Gujarat Titans"
+  },
+  "Lucknow Super Giants__VS__Sunrisers Hyderabad": {
+    "matches": 7,
+    "team_a_wins": 5,
+    "team_b_wins": 2,
+    "team_a": "Lucknow Super Giants",
+    "team_b": "Sunrisers Hyderabad"
+  },
+  "Delhi Capitals__VS__Lucknow Super Giants": {
+    "matches": 8,
+    "team_a_wins": 5,
+    "team_b_wins": 3,
+    "team_a": "Delhi Capitals",
+    "team_b": "Lucknow Super Giants"
+  },
+  "Gujarat Titans__VS__Punjab Kings": {
+    "matches": 8,
+    "team_a_wins": 4,
+    "team_b_wins": 4,
+    "team_a": "Gujarat Titans",
+    "team_b": "Punjab Kings"
+  },
+  "Lucknow Super Giants__VS__Rajasthan Royals": {
+    "matches": 8,
+    "team_a_wins": 2,
+    "team_b_wins": 6,
+    "team_a": "Lucknow Super Giants",
+    "team_b": "Rajasthan Royals"
+  },
+  "Gujarat Titans__VS__Sunrisers Hyderabad": {
+    "matches": 7,
+    "team_a_wins": 6,
+    "team_b_wins": 1,
+    "team_a": "Gujarat Titans",
+    "team_b": "Sunrisers Hyderabad"
+  },
+  "Gujarat Titans__VS__Rajasthan Royals": {
+    "matches": 11,
+    "team_a_wins": 8,
+    "team_b_wins": 3,
+    "team_a": "Gujarat Titans",
+    "team_b": "Rajasthan Royals"
+  },
+  "Lucknow Super Giants__VS__Mumbai Indians": {
+    "matches": 9,
+    "team_a_wins": 6,
+    "team_b_wins": 3,
+    "team_a": "Lucknow Super Giants",
+    "team_b": "Mumbai Indians"
+  },
+  "Chennai Super Kings__VS__Gujarat Titans": {
+    "matches": 10,
+    "team_a_wins": 4,
+    "team_b_wins": 6,
+    "team_a": "Chennai Super Kings",
+    "team_b": "Gujarat Titans"
+  },
+  "Lucknow Super Giants__VS__Royal Challengers Bengaluru": {
+    "matches": 8,
+    "team_a_wins": 3,
+    "team_b_wins": 5,
+    "team_a": "Lucknow Super Giants",
+    "team_b": "Royal Challengers Bengaluru"
+  },
+  "Gujarat Titans__VS__Kolkata Knight Riders": {
+    "matches": 6,
+    "team_a_wins": 4,
+    "team_b_wins": 2,
+    "team_a": "Gujarat Titans",
+    "team_b": "Kolkata Knight Riders"
+  },
+  "Lucknow Super Giants__VS__Punjab Kings": {
+    "matches": 8,
+    "team_a_wins": 3,
+    "team_b_wins": 5,
+    "team_a": "Lucknow Super Giants",
+    "team_b": "Punjab Kings"
+  },
+  "Gujarat Titans__VS__Royal Challengers Bengaluru": {
+    "matches": 10,
+    "team_a_wins": 4,
+    "team_b_wins": 6,
+    "team_a": "Gujarat Titans",
+    "team_b": "Royal Challengers Bengaluru"
+  },
+  "Gujarat Titans__VS__Mumbai Indians": {
+    "matches": 9,
+    "team_a_wins": 5,
+    "team_b_wins": 4,
+    "team_a": "Gujarat Titans",
+    "team_b": "Mumbai Indians"
+  },
+  "Kolkata Knight Riders__VS__Lucknow Super Giants": {
+    "matches": 8,
+    "team_a_wins": 3,
+    "team_b_wins": 5,
+    "team_a": "Kolkata Knight Riders",
+    "team_b": "Lucknow Super Giants"
+  }
+}

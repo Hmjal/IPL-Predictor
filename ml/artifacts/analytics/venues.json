@@ -1,0 +1,254 @@
+[
+  {
+    "venue": "Wankhede Stadium, Mumbai",
+    "matches": 132,
+    "chased_wins": 72,
+    "defended_wins": 59,
+    "chase_win_rate": 0.5455
+  },
+  {
+    "venue": "Eden Gardens, Kolkata",
+    "matches": 105,
+    "chased_wins": 58,
+    "defended_wins": 47,
+    "chase_win_rate": 0.5524
+  },
+  {
+    "venue": "Arun Jaitley Stadium, Delhi",
+    "matches": 103,
+    "chased_wins": 53,
+    "defended_wins": 48,
+    "chase_win_rate": 0.5146
+  },
+  {
+    "venue": "M Chinnaswamy Stadium, Bengaluru",
+    "matches": 101,
+    "chased_wins": 56,
+    "defended_wins": 44,
+    "chase_win_rate": 0.5545
+  },
+  {
+    "venue": "MA Chidambaram Stadium, Chepauk, Chennai",
+    "matches": 98,
+    "chased_wins": 45,
+    "defended_wins": 51,
+    "chase_win_rate": 0.4592
+  },
+  {
+    "venue": "Rajiv Gandhi International Stadium, Hyderabad",
+    "matches": 89,
+    "chased_wins": 47,
+    "defended_wins": 41,
+    "chase_win_rate": 0.5281
+  },
+  {
+    "venue": "Sawai Mansingh Stadium, Jaipur",
+    "matches": 68,
+    "chased_wins": 44,
+    "defended_wins": 24,
+    "chase_win_rate": 0.6471
+  },
+  {
+    "venue": "IS Bindra Stadium, Mohali",
+    "matches": 61,
+    "chased_wins": 34,
+    "defended_wins": 27,
+    "chase_win_rate": 0.5574
+  },
+  {
+    "venue": "Narendra Modi Stadium, Ahmedabad",
+    "matches": 53,
+    "chased_wins": 26,
+    "defended_wins": 26,
+    "chase_win_rate": 0.4906
+  },
+  {
+    "venue": "MCA Stadium, Pune",
+    "matches": 51,
+    "chased_wins": 23,
+    "defended_wins": 28,
+    "chase_win_rate": 0.451
+  },
+  {
+    "venue": "Dubai International Cricket Stadium, Dubai",
+    "matches": 46,
+    "chased_wins": 22,
+    "defended_wins": 21,
+    "chase_win_rate": 0.4783
+  },
+  {
+    "venue": "Dr DY Patil Sports Academy, Mumbai",
+    "matches": 37,
+    "chased_wins": 20,
+    "defended_wins": 17,
+    "chase_win_rate": 0.5405
+  },
+  {
+    "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+    "matches": 37,
+    "chased_wins": 21,
+    "defended_wins": 14,
+    "chase_win_rate": 0.5676
+  },
+  {
+    "venue": "Ekana Cricket Stadium, Lucknow",
+    "matches": 28,
+    "chased_wins": 16,
+    "defended_wins": 11,
+    "chase_win_rate": 0.5714
+  },
+  {
+    "venue": "Sharjah Cricket Stadium, Sharjah",
+    "matches": 28,
+    "chased_wins": 18,
+    "defended_wins": 10,
+    "chase_win_rate": 0.6429
+  },
+  {
+    "venue": "Brabourne Stadium, Mumbai",
+    "matches": 27,
+    "chased_wins": 13,
+    "defended_wins": 14,
+    "chase_win_rate": 0.4815
+  },
+  {
+    "venue": "HPCA Stadium, Dharamsala",
+    "matches": 18,
+    "chased_wins": 7,
+    "defended_wins": 11,
+    "chase_win_rate": 0.3889
+  },
+  {
+    "venue": "ACA-VDCA Cricket Stadium, Visakhapatnam",
+    "matches": 17,
+    "chased_wins": 8,
+    "defended_wins": 9,
+    "chase_win_rate": 0.4706
+  },
+  {
+    "venue": "Mullanpur Cricket Stadium, New Chandigarh",
+    "matches": 17,
+    "chased_wins": 9,
+    "defended_wins": 8,
+    "chase_win_rate": 0.5294
+  },
+  {
+    "venue": "Kingsmead, Durban",
+    "matches": 15,
+    "chased_wins": 6,
+    "defended_wins": 9,
+    "chase_win_rate": 0.4
+  },
+  {
+    "venue": "SuperSport Park, Centurion",
+    "matches": 12,
+    "chased_wins": 8,
+    "defended_wins": 4,
+    "chase_win_rate": 0.6667
+  },
+  {
+    "venue": "Niranjan Shah Stadium, Rajkot",
+    "matches": 10,
+    "chased_wins": 6,
+    "defended_wins": 3,
+    "chase_win_rate": 0.6
+  },
+  {
+    "venue": "Holkar Cricket Stadium, Indore",
+    "matches": 9,
+    "chased_wins": 8,
+    "defended_wins": 1,
+    "chase_win_rate": 0.8889
+  },
+  {
+    "venue": "Barsapara Cricket Stadium, Guwahati",
+    "matches": 8,
+    "chased_wins": 4,
+    "defended_wins": 4,
+    "chase_win_rate": 0.5
+  },
+  {
+    "venue": "New Wanderers Stadium, Johannesburg",
+    "matches": 8,
+    "chased_wins": 5,
+    "defended_wins": 3,
+    "chase_win_rate": 0.625
+  },
+  {
+    "venue": "Shaheed Veer Narayan Singh International Stadium, Raipur",
+    "matches": 8,
+    "chased_wins": 6,
+    "defended_wins": 2,
+    "chase_win_rate": 0.75
+  },
+  {
+    "venue": "Barabati Stadium, Cuttack",
+    "matches": 7,
+    "chased_wins": 3,
+    "defended_wins": 4,
+    "chase_win_rate": 0.4286
+  },
+  {
+    "venue": "JSCA International Stadium Complex, Ranchi",
+    "matches": 7,
+    "chased_wins": 5,
+    "defended_wins": 2,
+    "chase_win_rate": 0.7143
+  },
+  {
+    "venue": "Newlands, Cape Town",
+    "matches": 7,
+    "chased_wins": 2,
+    "defended_wins": 4,
+    "chase_win_rate": 0.2857
+  },
+  {
+    "venue": "St George's Park, Port Elizabeth",
+    "matches": 7,
+    "chased_wins": 4,
+    "defended_wins": 3,
+    "chase_win_rate": 0.5714
+  },
+  {
+    "venue": "Nehru Stadium, Kochi",
+    "matches": 5,
+    "chased_wins": 2,
+    "defended_wins": 3,
+    "chase_win_rate": 0.4
+  },
+  {
+    "venue": "Green Park, Kanpur",
+    "matches": 4,
+    "chased_wins": 4,
+    "defended_wins": 0,
+    "chase_win_rate": 1.0
+  },
+  {
+    "venue": "Buffalo Park, East London",
+    "matches": 3,
+    "chased_wins": 1,
+    "defended_wins": 2,
+    "chase_win_rate": 0.3333
+  },
+  {
+    "venue": "De Beers Diamond Oval, Kimberley",
+    "matches": 3,
+    "chased_wins": 2,
+    "defended_wins": 1,
+    "chase_win_rate": 0.6667
+  },
+  {
+    "venue": "VCA Stadium, Jamtha, Nagpur",
+    "matches": 3,
+    "chased_wins": 1,
+    "defended_wins": 2,
+    "chase_win_rate": 0.3333
+  },
+  {
+    "venue": "OUTsurance Oval, Bloemfontein",
+    "matches": 2,
+    "chased_wins": 1,
+    "defended_wins": 1,
+    "chase_win_rate": 0.5
+  }
+]

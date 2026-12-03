@@ -1,0 +1,1148 @@
+{
+  "Chennai Super Kings": {
+    "team": "Chennai Super Kings",
+    "matches": 265,
+    "wins": 148,
+    "losses": 117,
+    "win_rate": 0.5585,
+    "latest_elo": 1465.7,
+    "by_season": [
+      {
+        "season": 2008,
+        "matches": 16,
+        "wins": 9,
+        "win_rate": 0.5625
+      },
+      {
+        "season": 2009,
+        "matches": 14,
+        "wins": 8,
+        "win_rate": 0.5714
+      },
+      {
+        "season": 2010,
+        "matches": 16,
+        "wins": 9,
+        "win_rate": 0.5625
+      },
+      {
+        "season": 2011,
+        "matches": 16,
+        "wins": 11,
+        "win_rate": 0.6875
+      },
+      {
+        "season": 2012,
+        "matches": 18,
+        "wins": 10,
+        "win_rate": 0.5556
+      },
+      {
+        "season": 2013,
+        "matches": 18,
+        "wins": 12,
+        "win_rate": 0.6667
+      },
+      {
+        "season": 2014,
+        "matches": 16,
+        "wins": 10,
+        "win_rate": 0.625
+      },
+      {
+        "season": 2015,
+        "matches": 17,
+        "wins": 10,
+        "win_rate": 0.5882
+      },
+      {
+        "season": 2018,
+        "matches": 16,
+        "wins": 11,
+        "win_rate": 0.6875
+      },
+      {
+        "season": 2019,
+        "matches": 17,
+        "wins": 10,
+        "win_rate": 0.5882
+      },
+      {
+        "season": 2020,
+        "matches": 14,
+        "wins": 6,
+        "win_rate": 0.4286
+      },
+      {
+        "season": 2021,
+        "matches": 16,
+        "wins": 11,
+        "win_rate": 0.6875
+      },
+      {
+        "season": 2022,
+        "matches": 14,
+        "wins": 4,
+        "win_rate": 0.2857
+      },
+      {
+        "season": 2023,
+        "matches": 15,
+        "wins": 10,
+        "win_rate": 0.6667
+      },
+      {
+        "season": 2024,
+        "matches": 14,
+        "wins": 7,
+        "win_rate": 0.5
+      },
+      {
+        "season": 2025,
+        "matches": 14,
+        "wins": 4,
+        "win_rate": 0.2857
+      },
+      {
+        "season": 2026,
+        "matches": 14,
+        "wins": 6,
+        "win_rate": 0.4286
+      }
+    ]
+  },
+  "Deccan Chargers": {
+    "team": "Deccan Chargers",
+    "matches": 75,
+    "wins": 29,
+    "losses": 46,
+    "win_rate": 0.3867,
+    "latest_elo": 1420.2,
+    "by_season": [
+      {
+        "season": 2008,
+        "matches": 14,
+        "wins": 2,
+        "win_rate": 0.1429
+      },
+      {
+        "season": 2009,
+        "matches": 16,
+        "wins": 9,
+        "win_rate": 0.5625
+      },
+      {
+        "season": 2010,
+        "matches": 16,
+        "wins": 8,
+        "win_rate": 0.5
+      },
+      {
+        "season": 2011,
+        "matches": 14,
+        "wins": 6,
+        "win_rate": 0.4286
+      },
+      {
+        "season": 2012,
+        "matches": 15,
+        "wins": 4,
+        "win_rate": 0.2667
+      }
+    ]
+  },
+  "Delhi Capitals": {
+    "team": "Delhi Capitals",
+    "matches": 277,
+    "wins": 129,
+    "losses": 148,
+    "win_rate": 0.4657,
+    "latest_elo": 1496.5,
+    "by_season": [
+      {
+        "season": 2008,
+        "matches": 14,
+        "wins": 7,
+        "win_rate": 0.5
+      },
+      {
+        "season": 2009,
+        "matches": 15,
+        "wins": 10,
+        "win_rate": 0.6667
+      },
+      {
+        "season": 2010,
+        "matches": 14,
+        "wins": 7,
+        "win_rate": 0.5
+      },
+      {
+        "season": 2011,
+        "matches": 13,
+        "wins": 4,
+        "win_rate": 0.3077
+      },
+      {
+        "season": 2012,
+        "matches": 18,
+        "wins": 11,
+        "win_rate": 0.6111
+      },
+      {
+        "season": 2013,
+        "matches": 16,
+        "wins": 3,
+        "win_rate": 0.1875
+      },
+      {
+        "season": 2014,
+        "matches": 14,
+        "wins": 2,
+        "win_rate": 0.1429
+      },
+      {
+        "season": 2015,
+        "matches": 13,
+        "wins": 5,
+        "win_rate": 0.3846
+      },
+      {
+        "season": 2016,
+        "matches": 14,
+        "wins": 7,
+        "win_rate": 0.5
+      },
+      {
+        "season": 2017,
+        "matches": 14,
+        "wins": 6,
+        "win_rate": 0.4286
+      },
+      {
+        "season": 2018,
+        "matches": 14,
+        "wins": 5,
+        "win_rate": 0.3571
+      },
+      {
+        "season": 2019,
+        "matches": 16,
+        "wins": 10,
+        "win_rate": 0.625
+      },
+      {
+        "season": 2020,
+        "matches": 17,
+        "wins": 9,
+        "win_rate": 0.5294
+      },
+      {
+        "season": 2021,
+        "matches": 16,
+        "wins": 10,
+        "win_rate": 0.625
+      },
+      {
+        "season": 2022,
+        "matches": 14,
+        "wins": 7,
+        "win_rate": 0.5
+      },
+      {
+        "season": 2023,
+        "matches": 14,
+        "wins": 5,
+        "win_rate": 0.3571
+      },
+      {
+        "season": 2024,
+        "matches": 14,
+        "wins": 7,
+        "win_rate": 0.5
+      },
+      {
+        "season": 2025,
+        "matches": 13,
+        "wins": 7,
+        "win_rate": 0.5385
+      },
+      {
+        "season": 2026,
+        "matches": 14,
+        "wins": 7,
+        "win_rate": 0.5
+      }
+    ]
+  },
+  "Gujarat Lions": {
+    "team": "Gujarat Lions",
+    "matches": 30,
+    "wins": 13,
+    "losses": 17,
+    "win_rate": 0.4333,
+    "latest_elo": 1456.6,
+    "by_season": [
+      {
+        "season": 2016,
+        "matches": 16,
+        "wins": 9,
+        "win_rate": 0.5625
+      },
+      {
+        "season": 2017,
+        "matches": 14,
+        "wins": 4,
+        "win_rate": 0.2857
+      }
+    ]
+  },
+  "Gujarat Titans": {
+    "team": "Gujarat Titans",
+    "matches": 77,
+    "wins": 47,
+    "losses": 30,
+    "win_rate": 0.6104,
+    "latest_elo": 1556.0,
+    "by_season": [
+      {
+        "season": 2022,
+        "matches": 16,
+        "wins": 12,
+        "win_rate": 0.75
+      },
+      {
+        "season": 2023,
+        "matches": 17,
+        "wins": 11,
+        "win_rate": 0.6471
+      },
+      {
+        "season": 2024,
+        "matches": 12,
+        "wins": 5,
+        "win_rate": 0.4167
+      },
+      {
+        "season": 2025,
+        "matches": 15,
+        "wins": 9,
+        "win_rate": 0.6
+      },
+      {
+        "season": 2026,
+        "matches": 17,
+        "wins": 10,
+        "win_rate": 0.5882
+      }
+    ]
+  },
+  "Kochi Tuskers Kerala": {
+    "team": "Kochi Tuskers Kerala",
+    "matches": 14,
+    "wins": 6,
+    "losses": 8,
+    "win_rate": 0.4286,
+    "latest_elo": 1490.9,
+    "by_season": [
+      {
+        "season": 2011,
+        "matches": 14,
+        "wins": 6,
+        "win_rate": 0.4286
+      }
+    ]
+  },
+  "Kolkata Knight Riders": {
+    "team": "Kolkata Knight Riders",
+    "matches": 276,
+    "wins": 142,
+    "losses": 134,
+    "win_rate": 0.5145,
+    "latest_elo": 1513.6,
+    "by_season": [
+      {
+        "season": 2008,
+        "matches": 13,
+        "wins": 6,
+        "win_rate": 0.4615
+      },
+      {
+        "season": 2009,
+        "matches": 13,
+        "wins": 3,
+        "win_rate": 0.2308
+      },
+      {
+        "season": 2010,
+        "matches": 14,
+        "wins": 7,
+        "win_rate": 0.5
+      },
+      {
+        "season": 2011,
+        "matches": 15,
+        "wins": 8,
+        "win_rate": 0.5333
+      },
+      {
+        "season": 2012,
+        "matches": 17,
+        "wins": 12,
+        "win_rate": 0.7059
+      },
+      {
+        "season": 2013,
+        "matches": 16,
+        "wins": 6,
+        "win_rate": 0.375
+      },
+      {
+        "season": 2014,
+        "matches": 16,
+        "wins": 11,
+        "win_rate": 0.6875
+      },
+      {
+        "season": 2015,
+        "matches": 13,
+        "wins": 7,
+        "win_rate": 0.5385
+      },
+      {
+        "season": 2016,
+        "matches": 15,
+        "wins": 8,
+        "win_rate": 0.5333
+      },
+      {
+        "season": 2017,
+        "matches": 16,
+        "wins": 9,
+        "win_rate": 0.5625
+      },
+      {
+        "season": 2018,
+        "matches": 16,
+        "wins": 9,
+        "win_rate": 0.5625
+      },
+      {
+        "season": 2019,
+        "matches": 14,
+        "wins": 6,
+        "win_rate": 0.4286
+      },
+      {
+        "season": 2020,
+        "matches": 14,
+        "wins": 7,
+        "win_rate": 0.5
+      },
+      {
+        "season": 2021,
+        "matches": 17,
+        "wins": 9,
+        "win_rate": 0.5294
+      },
+      {
+        "season": 2022,
+        "matches": 14,
+        "wins": 6,
+        "win_rate": 0.4286
+      },
+      {
+        "season": 2023,
+        "matches": 14,
+        "wins": 6,
+        "win_rate": 0.4286
+      },
+      {
+        "season": 2024,
+        "matches": 14,
+        "wins": 11,
+        "win_rate": 0.7857
+      },
+      {
+        "season": 2025,
+        "matches": 12,
+        "wins": 5,
+        "win_rate": 0.4167
+      },
+      {
+        "season": 2026,
+        "matches": 13,
+        "wins": 6,
+        "win_rate": 0.4615
+      }
+    ]
+  },
+  "Lucknow Super Giants": {
+    "team": "Lucknow Super Giants",
+    "matches": 71,
+    "wins": 34,
+    "losses": 37,
+    "win_rate": 0.4789,
+    "latest_elo": 1442.1,
+    "by_season": [
+      {
+        "season": 2022,
+        "matches": 15,
+        "wins": 9,
+        "win_rate": 0.6
+      },
+      {
+        "season": 2023,
+        "matches": 14,
+        "wins": 8,
+        "win_rate": 0.5714
+      },
+      {
+        "season": 2024,
+        "matches": 14,
+        "wins": 7,
+        "win_rate": 0.5
+      },
+      {
+        "season": 2025,
+        "matches": 14,
+        "wins": 6,
+        "win_rate": 0.4286
+      },
+      {
+        "season": 2026,
+        "matches": 14,
+        "wins": 4,
+        "win_rate": 0.2857
+      }
+    ]
+  },
+  "Mumbai Indians": {
+    "team": "Mumbai Indians",
+    "matches": 291,
+    "wins": 157,
+    "losses": 134,
+    "win_rate": 0.5395,
+    "latest_elo": 1455.1,
+    "by_season": [
+      {
+        "season": 2008,
+        "matches": 14,
+        "wins": 7,
+        "win_rate": 0.5
+      },
+      {
+        "season": 2009,
+        "matches": 13,
+        "wins": 5,
+        "win_rate": 0.3846
+      },
+      {
+        "season": 2010,
+        "matches": 16,
+        "wins": 11,
+        "win_rate": 0.6875
+      },
+      {
+        "season": 2011,
+        "matches": 16,
+        "wins": 10,
+        "win_rate": 0.625
+      },
+      {
+        "season": 2012,
+        "matches": 17,
+        "wins": 10,
+        "win_rate": 0.5882
+      },
+      {
+        "season": 2013,
+        "matches": 19,
+        "wins": 13,
+        "win_rate": 0.6842
+      },
+      {
+        "season": 2014,
+        "matches": 15,
+        "wins": 7,
+        "win_rate": 0.4667
+      },
+      {
+        "season": 2015,
+        "matches": 16,
+        "wins": 10,
+        "win_rate": 0.625
+      },
+      {
+        "season": 2016,
+        "matches": 14,
+        "wins": 7,
+        "win_rate": 0.5
+      },
+      {
+        "season": 2017,
+        "matches": 17,
+        "wins": 12,
+        "win_rate": 0.7059
+      },
+      {
+        "season": 2018,
+        "matches": 14,
+        "wins": 6,
+        "win_rate": 0.4286
+      },
+      {
+        "season": 2019,
+        "matches": 16,
+        "wins": 11,
+        "win_rate": 0.6875
+      },
+      {
+        "season": 2020,
+        "matches": 16,
+        "wins": 11,
+        "win_rate": 0.6875
+      },
+      {
+        "season": 2021,
+        "matches": 14,
+        "wins": 7,
+        "win_rate": 0.5
+      },
+      {
+        "season": 2022,
+        "matches": 14,
+        "wins": 4,
+        "win_rate": 0.2857
+      },
+      {
+        "season": 2023,
+        "matches": 16,
+        "wins": 9,
+        "win_rate": 0.5625
+      },
+      {
+        "season": 2024,
+        "matches": 14,
+        "wins": 4,
+        "win_rate": 0.2857
+      },
+      {
+        "season": 2025,
+        "matches": 16,
+        "wins": 9,
+        "win_rate": 0.5625
+      },
+      {
+        "season": 2026,
+        "matches": 14,
+        "wins": 4,
+        "win_rate": 0.2857
+      }
+    ]
+  },
+  "Pune Warriors India": {
+    "team": "Pune Warriors India",
+    "matches": 45,
+    "wins": 12,
+    "losses": 33,
+    "win_rate": 0.2667,
+    "latest_elo": 1372.4,
+    "by_season": [
+      {
+        "season": 2011,
+        "matches": 13,
+        "wins": 4,
+        "win_rate": 0.3077
+      },
+      {
+        "season": 2012,
+        "matches": 16,
+        "wins": 4,
+        "win_rate": 0.25
+      },
+      {
+        "season": 2013,
+        "matches": 16,
+        "wins": 4,
+        "win_rate": 0.25
+      }
+    ]
+  },
+  "Punjab Kings": {
+    "team": "Punjab Kings",
+    "matches": 275,
+    "wins": 129,
+    "losses": 146,
+    "win_rate": 0.4691,
+    "latest_elo": 1493.4,
+    "by_season": [
+      {
+        "season": 2008,
+        "matches": 15,
+        "wins": 10,
+        "win_rate": 0.6667
+      },
+      {
+        "season": 2009,
+        "matches": 14,
+        "wins": 7,
+        "win_rate": 0.5
+      },
+      {
+        "season": 2010,
+        "matches": 14,
+        "wins": 4,
+        "win_rate": 0.2857
+      },
+      {
+        "season": 2011,
+        "matches": 14,
+        "wins": 7,
+        "win_rate": 0.5
+      },
+      {
+        "season": 2012,
+        "matches": 16,
+        "wins": 8,
+        "win_rate": 0.5
+      },
+      {
+        "season": 2013,
+        "matches": 16,
+        "wins": 8,
+        "win_rate": 0.5
+      },
+      {
+        "season": 2014,
+        "matches": 17,
+        "wins": 12,
+        "win_rate": 0.7059
+      },
+      {
+        "season": 2015,
+        "matches": 14,
+        "wins": 3,
+        "win_rate": 0.2143
+      },
+      {
+        "season": 2016,
+        "matches": 14,
+        "wins": 4,
+        "win_rate": 0.2857
+      },
+      {
+        "season": 2017,
+        "matches": 14,
+        "wins": 7,
+        "win_rate": 0.5
+      },
+      {
+        "season": 2018,
+        "matches": 14,
+        "wins": 6,
+        "win_rate": 0.4286
+      },
+      {
+        "season": 2019,
+        "matches": 14,
+        "wins": 6,
+        "win_rate": 0.4286
+      },
+      {
+        "season": 2020,
+        "matches": 14,
+        "wins": 6,
+        "win_rate": 0.4286
+      },
+      {
+        "season": 2021,
+        "matches": 14,
+        "wins": 6,
+        "win_rate": 0.4286
+      },
+      {
+        "season": 2022,
+        "matches": 14,
+        "wins": 7,
+        "win_rate": 0.5
+      },
+      {
+        "season": 2023,
+        "matches": 14,
+        "wins": 6,
+        "win_rate": 0.4286
+      },
+      {
+        "season": 2024,
+        "matches": 14,
+        "wins": 5,
+        "win_rate": 0.3571
+      },
+      {
+        "season": 2025,
+        "matches": 16,
+        "wins": 10,
+        "win_rate": 0.625
+      },
+      {
+        "season": 2026,
+        "matches": 13,
+        "wins": 7,
+        "win_rate": 0.5385
+      }
+    ]
+  },
+  "Rajasthan Royals": {
+    "team": "Rajasthan Royals",
+    "matches": 249,
+    "wins": 125,
+    "losses": 124,
+    "win_rate": 0.502,
+    "latest_elo": 1505.8,
+    "by_season": [
+      {
+        "season": 2008,
+        "matches": 16,
+        "wins": 13,
+        "win_rate": 0.8125
+      },
+      {
+        "season": 2009,
+        "matches": 13,
+        "wins": 6,
+        "win_rate": 0.4615
+      },
+      {
+        "season": 2010,
+        "matches": 14,
+        "wins": 6,
+        "win_rate": 0.4286
+      },
+      {
+        "season": 2011,
+        "matches": 13,
+        "wins": 6,
+        "win_rate": 0.4615
+      },
+      {
+        "season": 2012,
+        "matches": 16,
+        "wins": 7,
+        "win_rate": 0.4375
+      },
+      {
+        "season": 2013,
+        "matches": 18,
+        "wins": 11,
+        "win_rate": 0.6111
+      },
+      {
+        "season": 2014,
+        "matches": 14,
+        "wins": 7,
+        "win_rate": 0.5
+      },
+      {
+        "season": 2015,
+        "matches": 13,
+        "wins": 7,
+        "win_rate": 0.5385
+      },
+      {
+        "season": 2018,
+        "matches": 15,
+        "wins": 7,
+        "win_rate": 0.4667
+      },
+      {
+        "season": 2019,
+        "matches": 13,
+        "wins": 5,
+        "win_rate": 0.3846
+      },
+      {
+        "season": 2020,
+        "matches": 14,
+        "wins": 6,
+        "win_rate": 0.4286
+      },
+      {
+        "season": 2021,
+        "matches": 14,
+        "wins": 5,
+        "win_rate": 0.3571
+      },
+      {
+        "season": 2022,
+        "matches": 17,
+        "wins": 10,
+        "win_rate": 0.5882
+      },
+      {
+        "season": 2023,
+        "matches": 14,
+        "wins": 7,
+        "win_rate": 0.5
+      },
+      {
+        "season": 2024,
+        "matches": 15,
+        "wins": 9,
+        "win_rate": 0.6
+      },
+      {
+        "season": 2025,
+        "matches": 14,
+        "wins": 4,
+        "win_rate": 0.2857
+      },
+      {
+        "season": 2026,
+        "matches": 16,
+        "wins": 9,
+        "win_rate": 0.5625
+      }
+    ]
+  },
+  "Rising Pune Supergiant": {
+    "team": "Rising Pune Supergiant",
+    "matches": 30,
+    "wins": 15,
+    "losses": 15,
+    "win_rate": 0.5,
+    "latest_elo": 1545.7,
+    "by_season": [
+      {
+        "season": 2016,
+        "matches": 14,
+        "wins": 5,
+        "win_rate": 0.3571
+      },
+      {
+        "season": 2017,
+        "matches": 16,
+        "wins": 10,
+        "win_rate": 0.625
+      }
+    ]
+  },
+  "Royal Challengers Bengaluru": {
+    "team": "Royal Challengers Bengaluru",
+    "matches": 283,
+    "wins": 145,
+    "losses": 138,
+    "win_rate": 0.5124,
+    "latest_elo": 1577.9,
+    "by_season": [
+      {
+        "season": 2008,
+        "matches": 14,
+        "wins": 4,
+        "win_rate": 0.2857
+      },
+      {
+        "season": 2009,
+        "matches": 16,
+        "wins": 9,
+        "win_rate": 0.5625
+      },
+      {
+        "season": 2010,
+        "matches": 16,
+        "wins": 8,
+        "win_rate": 0.5
+      },
+      {
+        "season": 2011,
+        "matches": 16,
+        "wins": 10,
+        "win_rate": 0.625
+      },
+      {
+        "season": 2012,
+        "matches": 15,
+        "wins": 8,
+        "win_rate": 0.5333
+      },
+      {
+        "season": 2013,
+        "matches": 16,
+        "wins": 9,
+        "win_rate": 0.5625
+      },
+      {
+        "season": 2014,
+        "matches": 14,
+        "wins": 5,
+        "win_rate": 0.3571
+      },
+      {
+        "season": 2015,
+        "matches": 14,
+        "wins": 8,
+        "win_rate": 0.5714
+      },
+      {
+        "season": 2016,
+        "matches": 16,
+        "wins": 9,
+        "win_rate": 0.5625
+      },
+      {
+        "season": 2017,
+        "matches": 13,
+        "wins": 3,
+        "win_rate": 0.2308
+      },
+      {
+        "season": 2018,
+        "matches": 14,
+        "wins": 6,
+        "win_rate": 0.4286
+      },
+      {
+        "season": 2019,
+        "matches": 13,
+        "wins": 5,
+        "win_rate": 0.3846
+      },
+      {
+        "season": 2020,
+        "matches": 15,
+        "wins": 7,
+        "win_rate": 0.4667
+      },
+      {
+        "season": 2021,
+        "matches": 15,
+        "wins": 9,
+        "win_rate": 0.6
+      },
+      {
+        "season": 2022,
+        "matches": 16,
+        "wins": 9,
+        "win_rate": 0.5625
+      },
+      {
+        "season": 2023,
+        "matches": 14,
+        "wins": 7,
+        "win_rate": 0.5
+      },
+      {
+        "season": 2024,
+        "matches": 15,
+        "wins": 7,
+        "win_rate": 0.4667
+      },
+      {
+        "season": 2025,
+        "matches": 15,
+        "wins": 11,
+        "win_rate": 0.7333
+      },
+      {
+        "season": 2026,
+        "matches": 16,
+        "wins": 11,
+        "win_rate": 0.6875
+      }
+    ]
+  },
+  "Sunrisers Hyderabad": {
+    "team": "Sunrisers Hyderabad",
+    "matches": 210,
+    "wins": 103,
+    "losses": 107,
+    "win_rate": 0.4905,
+    "latest_elo": 1544.0,
+    "by_season": [
+      {
+        "season": 2013,
+        "matches": 17,
+        "wins": 10,
+        "win_rate": 0.5882
+      },
+      {
+        "season": 2014,
+        "matches": 14,
+        "wins": 6,
+        "win_rate": 0.4286
+      },
+      {
+        "season": 2015,
+        "matches": 14,
+        "wins": 7,
+        "win_rate": 0.5
+      },
+      {
+        "season": 2016,
+        "matches": 17,
+        "wins": 11,
+        "win_rate": 0.6471
+      },
+      {
+        "season": 2017,
+        "matches": 14,
+        "wins": 8,
+        "win_rate": 0.5714
+      },
+      {
+        "season": 2018,
+        "matches": 17,
+        "wins": 10,
+        "win_rate": 0.5882
+      },
+      {
+        "season": 2019,
+        "matches": 15,
+        "wins": 6,
+        "win_rate": 0.4
+      },
+      {
+        "season": 2020,
+        "matches": 16,
+        "wins": 8,
+        "win_rate": 0.5
+      },
+      {
+        "season": 2021,
+        "matches": 14,
+        "wins": 3,
+        "win_rate": 0.2143
+      },
+      {
+        "season": 2022,
+        "matches": 14,
+        "wins": 6,
+        "win_rate": 0.4286
+      },
+      {
+        "season": 2023,
+        "matches": 14,
+        "wins": 4,
+        "win_rate": 0.2857
+      },
+      {
+        "season": 2024,
+        "matches": 16,
+        "wins": 9,
+        "win_rate": 0.5625
+      },
+      {
+        "season": 2025,
+        "matches": 13,
+        "wins": 6,
+        "win_rate": 0.4615
+      },
+      {
+        "season": 2026,
+        "matches": 15,
+        "wins": 9,
+        "win_rate": 0.6
+      }
+    ]
+  }
+}
