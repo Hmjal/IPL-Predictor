@@ -1,5 +1,15 @@
-# Minimal inference & API dependencies (pinned for reproducibility)
+# Inference & API dependencies (CPU-only, pinned for reproducibility)
 fastapi==0.115.6
 uvicorn[standard]==0.34.0
 pydantic==2.10.4
 pydantic-settings==2.7.0
+numpy==2.2.2
+pandas==2.2.3
+pyarrow==19.0.0
+scikit-learn==1.6.1
+joblib==1.4.2
+xgboost==2.1.4
+lightgbm==4.6.0
+catboost==1.2.7
+shap==0.46.0
+pymongo==4.10.1
